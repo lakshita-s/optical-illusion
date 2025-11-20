@@ -1,0 +1,16 @@
+the process of researching, designing, and fine-tuning my optical illusion:
+
+I started research for this illusion project by looking at my favorite Indian cultural patternst to find illusions within repeats, which inspired 2/3 of my ideas: 
+
+1. rangoli illusion- rangoli is a cultural practice of making a floor painting using powdered colors and it normally includes designing in a tesselation pattern, like a mandala. I thought I could make a moving rangoli, with shapes moving and changing, but I wasn't sure how to even start with something like that. The example my professor gave of an old illusion of theirs was quite similar though- I'd like to try follow that and figure this idea out in the future.
+
+2. patola weaving grids illusion- patola weaving is a type of popular indian fabric, and I find the patterns really beautiful. I wanted to translate a patola grid type of pattern into an animating illusion: which is of course what I ended up trying for this project :) 
+
+3. a slither.io illusion- to make a big snake look like its eating itself, switching sides, and a bunch of smaller snakes in between making shapes. I could probably do this using knowledge from some of the coding we did as a class when we learned how to make a physics engine and balls in motion!! 
+
+I decided to go ahead with the patola design because I thought it would be really fun and interesting. It ended up being a lot different than I imagined in my head when I started- but I'm happy with my outcome. I watched Patt Vira's truchet tiles tutorials to learn how to make a grid, tiling pattern, and then I made two shapes tiling grids of my own design, and animated it (which was the hard part to figure out). I found it difficult to make the rows and columns move, but I found a p5 game tutorial with shifts that helped, along with the motion coding we learned in class.
+
+
+how my optical illusion can get deployed in the world:
+
+i think this illusion could be a loading screen of some sort? or a game where you try to stop the motion at a perfect time (when the grid of triangles make squares, or the arcs make circles) for a secondary effect.
